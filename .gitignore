@@ -12,6 +12,7 @@
 !/vercel.json
 !/.vercelignore
 !/.env.example
+!/mise.toml
 !/README.md
 !/CLAUDE.md
 !/LICENSE
